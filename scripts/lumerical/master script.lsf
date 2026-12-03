@@ -1,0 +1,315 @@
+function Build_region(lengthL,Width,height,lower_wavelength,upper_wavelength,freq_points,mesh){
+    addplane;
+    set("injection axis","z");
+    set("direction","backward");
+    set("x",0);
+    set("x span",(lengthL)*10^-9);
+    set("y",0);
+    set("y span",(Width)*10^-9);
+    set("z",(height+50)*10^-9);
+    set("wavelength start",lower_wavelength*10^-9);
+    set("wavelength stop", upper_wavelength*10^-9);
+    set("polarization angle",0);
+    set("name","p-pol");
+    
+    addplane;
+    set("injection axis","z");
+    set("direction","backward");
+    set("x",0);
+    set("x span",(lengthL)*10^-9);
+    set("y",0);
+    set("y span",(Width)*10^-9);
+    set("z",(height+50)*10^-9);
+    set("wavelength start",lower_wavelength*10^-9);
+    set("wavelength stop", upper_wavelength*10^-9);
+    set("polarization angle",90);
+    set("name","s-pol");
+    
+    #FDTD 
+    addfdtd;
+    set('auto shutoff min',10^-6);
+    set("x",0);
+    set("x span",(lengthL)*10^-9);
+    set("y",0);
+    set("y span",(Width)*10^-9);
+    set("z min", -50*10^-9);
+    set("z max",(height+150)*10^-9);
+    set("mesh accuracy",mesh);
+    set("mesh refinement",2);
+    setnamed("FDTD","min mesh step",1*10^-10);
+    set("allow symmetry on all boundaries",1);
+    set("x min bc",3);
+    set("x max bc",3);
+    set("y min bc",3);
+    set("y max bc",3);
+    set("pml profile",2);
+
+    #Transmission Profile
+    addpower;
+    set("name","Transmission");
+    set("monitor type",7);
+    set("x",0);
+    set("x span",(lengthL)*10^-9);
+    set("y",0);
+    set("y span",(Width)*10^-9);
+    set("z", (height+100)*10^-9);
+    set("override global monitor settings",1);
+    set("frequency points", freq_points);
+    set("output Ex",0);
+    set("output Ey",0);
+    set("output Ez",0);
+    set("output Hx",0);
+    set("output Hy",0);
+    set("output Hz",0);
+}
+
+function Build_Circle(Diameter, Period, Height, Material, center_x, center_y, z_min){
+    addcircle;
+    #set("material","SiO2 (Glass) - Palik");
+    set("material", Material);
+    set("name", "Circle");
+    radius = ((Diameter / 100) * Period) / 2;
+    set("radius",radius*10^-9);
+    set("x",center_x*10^-9);
+    set("y",center_y*10^-9);
+    set('z min',z_min*10^-9);
+    set('z max',(Height*10^-9)+(z_min*10^-9));
+}
+
+function Build_Cross(Length, Width, Period, Height, Material, center_x, center_y,z_min){
+    side_length = (Length / 100) * Period;
+    side_width = (Width / 100) * Period;
+    
+    addrect;
+    set("material", Material);
+    set("name", "Cross_Horizontal");
+    set("x span",side_length*10^-9);
+    set("y span",side_width*10^-9);
+    set('z min',z_min*10^-9);
+    set('z max',(Height*10^-9)+(z_min*10^-9));
+    set("x",center_x*10^-9);
+    set("y",center_y*10^-9);
+    
+    addrect;
+    set("material", Material);
+    set("name", "Cross_Vertical");
+    set("x span",side_width*10^-9);
+    set("y span",side_length*10^-9);
+    set('z min',z_min*10^-9);
+    set('z max',(Height*10^-9)+(z_min*10^-9));
+    set("x",center_x*10^-9);
+    set("y",center_y*10^-9);
+}
+
+function Build_Ellipse(MajorAxis, MinorAxis, Period, Height, Material, center_x, center_y, z_min, RotationAngle) {
+    
+    MajorAxis = ((MajorAxis / 100) * Period) * 10^-9;  
+    MinorAxis = ((MinorAxis / 100) * Period) * 10^-9;  
+    center_x = center_x * 10^-9;  
+    center_y = center_y * 10^-9;  
+  
+    addcircle;
+    set("name", "Ellipse");
+    set("x", center_x);  
+    set("y", center_y);  
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min* 10^-9));  
+    set("radius", MajorAxis / 2);  
+    set("make ellipsoid", 1);  
+    set("radius 2", MinorAxis / 2);  
+    set("first axis", "z");  
+    set("rotation 1", RotationAngle);   
+    set("material", Material);
+}
+
+function Build_Rectangle(Length, Width, Period, Height, Material, center_x, center_y,z_min, RotationAngle) {
+    
+    Length = ((Length / 100) * Period) * 10^-9;  
+    Width = ((Width / 100) * Period) * 10^-9;  
+    center_x = center_x * 10^-9;  
+    center_y = center_y * 10^-9;  
+
+    addrect;
+    set("material", Material);
+    set("name", "Rectangle");
+    
+    set("x span", Length);
+    set("y span", Width);
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min* 10^-9));
+    set("x", center_x);
+    set("y", center_y);
+
+    set("first axis", "z");  
+    set("rotation 1", RotationAngle);  
+}
+
+function Build_Square(Length_Side, Period, Height, Material, center_x, center_y,z_min) {
+    
+    Length = ((Length_Side / 100) * Period) * 10^-9;  
+    Width = ((Length_Side / 100) * Period) * 10^-9;  
+    center_x = center_x * 10^-9;  
+    center_y = center_y * 10^-9;  
+
+    addrect;
+    set("material", Material);
+    set("name", "Square");
+    
+    set("x span", Length);
+    set("y span", Width);
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+    set("x", center_x);
+    set("y", center_y);
+
+    #set("first axis", "z");  
+    #set("rotation 1", RotationAngle);  
+}
+
+function Build_T(Length, Width, Period, Height, Material, center_x, center_y,z_min) {
+    Length = ((Length / 100) * Period) * 10^-9;  
+    Width = ((Width / 100) * Period) * 10^-9; 
+    center_x = center_x * 10^-9;  
+    center_y = center_y * 10^-9;  
+
+    
+    addrect;
+    set("name", "T_Vertical");
+    set("x min", center_x - (Width / 2));
+    set("x max", center_x + (Width / 2));
+    set("y min", center_y - (Length / 2));
+    set("y max", center_y + (Length / 2));
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+    set("material", Material);
+
+    
+    addrect;
+    set("name", "T_Horizontal");
+    set("x min", center_x - (Length / 2));
+    set("x max", center_x + (Length / 2));
+    set("y min", center_y + (Length / 2) - Width);
+    set("y max", center_y + (Length / 2));
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+    set("material", Material);
+}
+
+
+function Build_Hexagon(Distance, Period, Height, Material, center_x, center_y,z_min) {
+    n_sides=6; 
+    r=(Distance/100)*(Period/2)*10^-9;
+    
+    # x,y position of each corner
+    theta=linspace(0,360,n_sides+1);
+    theta=theta(1:n_sides);
+    x=r*cos(theta*pi/180);
+    y=r*sin(theta*pi/180);
+    
+    # combine x,y into one vertices matrix
+    V=matrix(n_sides,2);
+    V(1:n_sides,1)=x(1:n_sides);
+    V(1:n_sides,2)=y(1:n_sides);
+    
+    # add polygon object and set the vertices
+    addpoly;
+    set("vertices",V);
+    set("material", Material);
+    set("name", "Hexagon");
+    set("x",center_x*10^-9);
+    set("y",center_y*10^-9);
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+}
+
+function Build_L(Length, Width, Period, Height, Material, center_x, center_y,z_min){
+    if(Width>Length){
+     Length_copy=Length;
+     Length=Width;
+     Width=Length_copy;   
+    }
+    
+    Length = ((Length / 100) * Period) * 10^-9;  
+    Width = ((Width / 100) * Period) * 10^-9;
+    center_x = center_x * 10^-9;  
+    center_y = center_y * 10^-9;  
+
+    addrect;
+    set("name", "L_Vertical");
+    
+    set("x", center_x - Length/2 + Width/2);
+    set("x span",Width);
+    set("y", center_y);
+    set("y span", Length);
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+    set("material", Material);
+
+    addrect;
+    set("name", "L_Horizontal");
+    set("x", center_x);
+    set("x span", Length);
+    set("y", center_y - Length/2+ Width/2);
+    set("y span", Width);
+    set("z min", z_min* 10^-9);
+    set("z max", (Height * 10^-9)+(z_min*10^-9));
+    set("material", Material);
+}
+
+function Build_Substrate(Length,Width,Material){
+    addrect;
+    Length=Length*10^-9;
+    Width=Width*10^-9;
+    set("name","Substrate");
+    set("x",0);
+    set("x span",(Length));
+    set("y",0);
+    set("y span",(Width));
+    set("z max", 0*10^-9);
+    set("z min", -50*10^-9);
+    set("material",Material);
+}
+
+function Build_Middle_Layer(Length,Width,Material,z_min){
+    addrect;
+    Length=Length*10^-9;
+    Width=Width*10^-9;
+    set("name","Middle Layer");
+    set("x",0);
+    set("x span",(Length));
+    set("y",0);
+    set("y span",(Width));
+    set("z min", 0*10^-9);
+    set("z max", z_min*10^-9);
+    set("material",Material);
+}
+
+#Build_L(100,100,800,800,"SiO2 (Glass) - Palik",-400,0,100);
+
+if (0) {
+deleteall();
+
+Build_Circle(50,1000,800,"SiO2 (Glass) - Palik",-1500,1500,100);
+Build_Cross(25,50,1000,800,"SiO2 (Glass) - Palik",-1500,500,100);
+Build_Ellipse(25,50,1000,800,"SiO2 (Glass) - Palik",-1500,-500,100,0);
+#Build_Hexagon(100,1000,800,"SiO2 (Glass) - Palik",-1500,-1500,100);
+Build_Rectangle(25,50,1000,800,"SiO2 (Glass) - Palik",-500,1500,100,0);
+Build_Square(50,1000,800,"SiO2 (Glass) - Palik",-500,500,100); 
+Build_T(50,25,1000,800,"SiO2 (Glass) - Palik",-500,-500,100);
+Build_Hexagon(50,1000,800,"SiO2 (Glass) - Palik",-1500,-1500,100);
+Build_L(50,25,1000,800,"SiO2 (Glass) - Palik",-500,-1500,100);
+
+Build_Circle(50,1000,800,"SiO2 (Glass) - Palik",500,1500,100);
+Build_Cross(25,50,1000,800,"SiO2 (Glass) - Palik",500,500,100);
+Build_Ellipse(25,50,1000,800,"SiO2 (Glass) - Palik",500,-500,100,0);
+Build_Rectangle(25,50,1000,800,"SiO2 (Glass) - Palik",500,-1500,100,0);
+
+Build_Square(50,1000,800,"SiO2 (Glass) - Palik",1500,1500,100); 
+Build_T(50,25,1000,800,"SiO2 (Glass) - Palik",1500,500,100);
+Build_Hexagon(50,1000,800,"SiO2 (Glass) - Palik",1500,-500,100);
+Build_L(50,25,1000,800,"SiO2 (Glass) - Palik",1500,-1500,100);
+
+Build_Substrate(4000,4000,"Cr (Chromium) - Palik");
+Build_Middle_Layer(4000,4000,"Cr (Chromium) - Palik",100);
+Build_region(4000,4000,800+100,400,2600,400,3);
+}

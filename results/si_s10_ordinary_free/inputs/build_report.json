@@ -1,0 +1,9 @@
+{
+  "group": "ordinary_free",
+  "requested": 400,
+  "built_this_run": 399,
+  "missing_or_empty": [],
+  "gold_material": "Au (Gold) - Palik",
+  "folder": "<project root>\\Revision_2026\\MetaGPT_Holdout_AuCross\\FDTD\\ordinary_free",
+  "scope": "Geometry built and saved only. No simulation was run."
+}

@@ -1,0 +1,12 @@
+{
+  "source": "<project root>\\Meta-GPT-main\\data\\String_Dataset_Absorber_Only_2025_11_02 21_02_41\\input_x.pt",
+  "rows_read": 1000000,
+  "removed_au_top_with_cross": 99404,
+  "removed_relatives_of_non_training_labelled_structures": 1,
+  "kept": 900595,
+  "pretrain_train": 720476,
+  "pretrain_validation": 180119,
+  "rule": "token 10 (patterned-layer metal) == Au AND any cell token starts with \"X.\"",
+  "relatives": "same stack, lattice and period, and cell grid equal up to a periodic shift (group_key in prepare_benchmark.py)",
+  "not_checked": "rotations, reflections and near-duplicates of ordinary validation/test structures. Every Au-top structure with a cross is removed, so all symmetric relatives of the held-out combination are removed."
+}

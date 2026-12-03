@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# written by notebooks and scripts; not part of the release
+figures/
+outputs/
+_not_distributed/
+# large file provided separately (see README.md, Data availability)
+data/pretraining/input_x.pt
+# Lumerical writes these next to the working directory
+backup_for_*
+*.log

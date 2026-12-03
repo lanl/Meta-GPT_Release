@@ -1,0 +1,6 @@
+index,fsp_file,original_fsp_name,metastring,generated_string,target_id,status,mse_50pt,mae_50pt,mse_upsampled,mae_upsampled,mesh_accuracy_file,grid_points,wall_time_s,mesh_accuracy_stored,x_span_nm,y_span_nm,z_span_nm
+0,si_s11_mesh_convergence/AbsorberMesh_1.fsp,scripts/Mesh_Analysis/AbsorberMesh_1.fsp,,,,ok,,,,,1,61x18x55,198.581,1,800,1600,530
+1,si_s11_mesh_convergence/AbsorberMesh_2.fsp,scripts/Mesh_Analysis/AbsorberMesh_2.fsp,,,,ok,,,,,2,100x29x60,708.306,2,800,1600,530
+2,si_s11_mesh_convergence/AbsorberMesh_3.fsp,scripts/Mesh_Analysis/AbsorberMesh_3.fsp,,,,ok,,,,,3,70x40x129,1448.29,3,800,1600,530
+3,si_s11_mesh_convergence/AbsorberMesh_4.fsp,scripts/Mesh_Analysis/AbsorberMesh_4.fsp,,,,ok,,,,,4,90x51x140,2505.11,4,800,1600,530
+4,si_s11_mesh_convergence/AbsorberMesh_5.fsp,scripts/Mesh_Analysis/AbsorberMesh_5.fsp,,,,ok,,,,,5,109x62x151,4133.36,5,800,1600,530

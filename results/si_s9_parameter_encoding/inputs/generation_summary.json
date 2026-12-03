@@ -1,0 +1,54 @@
+{
+  "checkpoint": "mixed_parallel_original_split_seed42.pt",
+  "generated": 100,
+  "attempts": 100,
+  "unique": 100,
+  "seed": 20261128,
+  "top_metals": {
+    "Ti": 28,
+    "Cr": 55,
+    "Au": 6,
+    "Ag": 3,
+    "Cu": 5,
+    "Al": 3
+  },
+  "dielectrics": {
+    "Al2O3": 40,
+    "SiO2": 17,
+    "AlN": 12,
+    "SiN": 27,
+    "TiO2": 3,
+    "Si": 1
+  },
+  "substrates": {
+    "Cr": 88,
+    "Cu": 7,
+    "Ag": 1,
+    "Al": 2,
+    "Au": 2
+  },
+  "lattices": {
+    "2x3": 10,
+    "4x3": 11,
+    "2x2": 10,
+    "2x1": 5,
+    "3x3": 6,
+    "3x4": 5,
+    "4x4": 2,
+    "2x4": 9,
+    "1x3": 10,
+    "3x2": 10,
+    "1x2": 8,
+    "4x2": 7,
+    "4x1": 2,
+    "3x1": 2,
+    "1x4": 2,
+    "1x1": 1
+  },
+  "continuous_values_shared_by_all_samples": {
+    "dielectric_thickness_nm": 60,
+    "top_metal_thickness_nm": 60,
+    "period_nm": 450
+  },
+  "scope": "Structures only. No FDTD simulation has been run."
+}

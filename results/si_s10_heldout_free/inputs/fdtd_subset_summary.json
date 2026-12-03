@@ -1,0 +1,11 @@
+{
+  "group": "heldout_free",
+  "per_target": 4,
+  "targets": 50,
+  "simulations": 200,
+  "au_top_and_cross_in_subset": 11,
+  "au_top_and_cross_in_all_designs": 11,
+  "rule": "per target: all Au-top + cross designs first, then lowest sample numbers",
+  "note": "Au-top + cross designs are over-represented in the subset; take composition rates from generation_summary.json.",
+  "slurm_script": "run_GC_nes_heldout_free_subset.txt"
+}

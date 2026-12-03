@@ -1,0 +1,474 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train": 0.9122516818084946,
+      "validation": 0.8926167168491583
+    },
+    {
+      "epoch": 2,
+      "train": 0.8871731190461707,
+      "validation": 0.8787073048872213
+    },
+    {
+      "epoch": 3,
+      "train": 0.8768037737376037,
+      "validation": 0.8710674627066203
+    },
+    {
+      "epoch": 4,
+      "train": 0.8691491451062834,
+      "validation": 0.8693655112151913
+    },
+    {
+      "epoch": 5,
+      "train": 0.8621907084828148,
+      "validation": 0.8597738070687084
+    },
+    {
+      "epoch": 6,
+      "train": 0.8563475422621746,
+      "validation": 0.8543231485020323
+    },
+    {
+      "epoch": 7,
+      "train": 0.8517501850361995,
+      "validation": 0.8536549035366734
+    },
+    {
+      "epoch": 8,
+      "train": 0.8479052585830633,
+      "validation": 0.849949567434668
+    },
+    {
+      "epoch": 9,
+      "train": 0.844979802725758,
+      "validation": 0.8470511729242682
+    },
+    {
+      "epoch": 10,
+      "train": 0.8419156338930323,
+      "validation": 0.8479250180312017
+    },
+    {
+      "epoch": 11,
+      "train": 0.8395072329932568,
+      "validation": 0.8412531082038275
+    },
+    {
+      "epoch": 12,
+      "train": 0.8374556310529344,
+      "validation": 0.8402999783290084
+    },
+    {
+      "epoch": 13,
+      "train": 0.8353695768546934,
+      "validation": 0.8428853373973789
+    },
+    {
+      "epoch": 14,
+      "train": 0.8330522819079792,
+      "validation": 0.8359285940262773
+    },
+    {
+      "epoch": 15,
+      "train": 0.8317815601953665,
+      "validation": 0.8332827387900326
+    },
+    {
+      "epoch": 16,
+      "train": 0.8296491289800025,
+      "validation": 0.8337610684570065
+    },
+    {
+      "epoch": 17,
+      "train": 0.8282619922264072,
+      "validation": 0.8333259964772057
+    },
+    {
+      "epoch": 18,
+      "train": 0.8266452494359013,
+      "validation": 0.8324229882994884
+    },
+    {
+      "epoch": 19,
+      "train": 0.8247813836902443,
+      "validation": 0.8326799351757133
+    },
+    {
+      "epoch": 20,
+      "train": 0.8236073438888931,
+      "validation": 0.8301871237889283
+    },
+    {
+      "epoch": 21,
+      "train": 0.8221923765366421,
+      "validation": 0.8317218558958878
+    },
+    {
+      "epoch": 22,
+      "train": 0.8212026807422418,
+      "validation": 0.8281780038072676
+    },
+    {
+      "epoch": 23,
+      "train": 0.8198376527822535,
+      "validation": 0.8279110272439569
+    },
+    {
+      "epoch": 24,
+      "train": 0.8182205657633002,
+      "validation": 0.8302033863207036
+    },
+    {
+      "epoch": 25,
+      "train": 0.8170915143865237,
+      "validation": 0.8274944581862557
+    },
+    {
+      "epoch": 26,
+      "train": 0.8161242597388078,
+      "validation": 0.8287211647692474
+    },
+    {
+      "epoch": 27,
+      "train": 0.815317243079501,
+      "validation": 0.8294725807071905
+    },
+    {
+      "epoch": 28,
+      "train": 0.8144168904928062,
+      "validation": 0.8226605113856411
+    },
+    {
+      "epoch": 29,
+      "train": 0.8131229551839294,
+      "validation": 0.8211089348364798
+    },
+    {
+      "epoch": 30,
+      "train": 0.8115884027746432,
+      "validation": 0.8230253410774733
+    },
+    {
+      "epoch": 31,
+      "train": 0.8114893767360754,
+      "validation": 0.8240383113275216
+    },
+    {
+      "epoch": 32,
+      "train": 0.8104879697032006,
+      "validation": 0.8243214758367486
+    },
+    {
+      "epoch": 33,
+      "train": 0.8095106710875349,
+      "validation": 0.8212598065487127
+    },
+    {
+      "epoch": 34,
+      "train": 0.8081210467977745,
+      "validation": 0.8201535272784072
+    },
+    {
+      "epoch": 35,
+      "train": 0.8078292401667883,
+      "validation": 0.8194682718117647
+    },
+    {
+      "epoch": 36,
+      "train": 0.8073599339889347,
+      "validation": 0.8189112097344442
+    },
+    {
+      "epoch": 37,
+      "train": 0.8060419092555766,
+      "validation": 0.8184292316931514
+    },
+    {
+      "epoch": 38,
+      "train": 0.8047599551728964,
+      "validation": 0.8174053894987254
+    },
+    {
+      "epoch": 39,
+      "train": 0.8040348448296615,
+      "validation": 0.8177019337259218
+    },
+    {
+      "epoch": 40,
+      "train": 0.8039298844090531,
+      "validation": 0.8213878796155644
+    },
+    {
+      "epoch": 41,
+      "train": 0.8028268376551284,
+      "validation": 0.8175294124127171
+    },
+    {
+      "epoch": 42,
+      "train": 0.8025372087782978,
+      "validation": 0.8179702338364057
+    },
+    {
+      "epoch": 43,
+      "train": 0.8018067650568597,
+      "validation": 0.8168891448844436
+    },
+    {
+      "epoch": 44,
+      "train": 0.800874999520581,
+      "validation": 0.8177671780577117
+    },
+    {
+      "epoch": 45,
+      "train": 0.7999312844519748,
+      "validation": 0.8179772019850804
+    },
+    {
+      "epoch": 46,
+      "train": 0.7997368753609357,
+      "validation": 0.8159814750905523
+    },
+    {
+      "epoch": 47,
+      "train": 0.799244409025984,
+      "validation": 0.8168873104945017
+    },
+    {
+      "epoch": 48,
+      "train": 0.7986665804849289,
+      "validation": 0.8150855574949004
+    },
+    {
+      "epoch": 49,
+      "train": 0.7978975499892499,
+      "validation": 0.8172854976562139
+    },
+    {
+      "epoch": 50,
+      "train": 0.7971549199358826,
+      "validation": 0.8148396641022191
+    },
+    {
+      "epoch": 51,
+      "train": 0.7963574356598668,
+      "validation": 0.818095716803765
+    },
+    {
+      "epoch": 52,
+      "train": 0.7961301416238473,
+      "validation": 0.817043608679781
+    },
+    {
+      "epoch": 53,
+      "train": 0.7952041285641034,
+      "validation": 0.813966658438017
+    },
+    {
+      "epoch": 54,
+      "train": 0.7944478261059845,
+      "validation": 0.8131371454768073
+    },
+    {
+      "epoch": 55,
+      "train": 0.7944778312343576,
+      "validation": 0.8175900197557394
+    },
+    {
+      "epoch": 56,
+      "train": 0.7938980529305265,
+      "validation": 0.8111285004522661
+    },
+    {
+      "epoch": 57,
+      "train": 0.7930528738645145,
+      "validation": 0.8120010593049557
+    },
+    {
+      "epoch": 58,
+      "train": 0.7931684627414942,
+      "validation": 0.8131759836000276
+    },
+    {
+      "epoch": 59,
+      "train": 0.7922648865029687,
+      "validation": 0.8171602679993184
+    },
+    {
+      "epoch": 60,
+      "train": 0.7915455991806865,
+      "validation": 0.8145991268185665
+    },
+    {
+      "epoch": 61,
+      "train": 0.7912067425687148,
+      "validation": 0.8142459993665212
+    },
+    {
+      "epoch": 62,
+      "train": 0.7901231165279001,
+      "validation": 0.8131750526840732
+    },
+    {
+      "epoch": 63,
+      "train": 0.7899935694508344,
+      "validation": 0.81377435217031
+    },
+    {
+      "epoch": 64,
+      "train": 0.7888849153200976,
+      "validation": 0.8115889365495341
+    },
+    {
+      "epoch": 65,
+      "train": 0.7888324121061788,
+      "validation": 0.8130398074128954
+    },
+    {
+      "epoch": 66,
+      "train": 0.7888127971403238,
+      "validation": 0.8118470528757334
+    },
+    {
+      "epoch": 67,
+      "train": 0.7882776234349451,
+      "validation": 0.8153285786283786
+    },
+    {
+      "epoch": 68,
+      "train": 0.787415619918474,
+      "validation": 0.8143085853457217
+    },
+    {
+      "epoch": 69,
+      "train": 0.7871343036828493,
+      "validation": 0.8122204796432506
+    },
+    {
+      "epoch": 70,
+      "train": 0.7862075315824701,
+      "validation": 0.8149257031121656
+    },
+    {
+      "epoch": 71,
+      "train": 0.784796937079717,
+      "validation": 0.8124063919326674
+    },
+    {
+      "epoch": 72,
+      "train": 0.7856480945688777,
+      "validation": 0.8139569052815209
+    },
+    {
+      "epoch": 73,
+      "train": 0.7847676988957852,
+      "validation": 0.8125291321106161
+    },
+    {
+      "epoch": 74,
+      "train": 0.7840834866985233,
+      "validation": 0.811568842696994
+    },
+    {
+      "epoch": 75,
+      "train": 0.7841299983556057,
+      "validation": 0.8118543904355012
+    },
+    {
+      "epoch": 76,
+      "train": 0.7831148330378184,
+      "validation": 0.8140793696325201
+    },
+    {
+      "epoch": 77,
+      "train": 0.782369641994009,
+      "validation": 0.8100857296334334
+    },
+    {
+      "epoch": 78,
+      "train": 0.7831520937814781,
+      "validation": 0.8119048794327755
+    },
+    {
+      "epoch": 79,
+      "train": 0.7813674323905822,
+      "validation": 0.8170544862532803
+    },
+    {
+      "epoch": 80,
+      "train": 0.7807759383655211,
+      "validation": 0.8124953967859608
+    },
+    {
+      "epoch": 81,
+      "train": 0.7801045813745191,
+      "validation": 0.8148638341423057
+    },
+    {
+      "epoch": 82,
+      "train": 0.7801364649348018,
+      "validation": 0.8121261229027695
+    },
+    {
+      "epoch": 83,
+      "train": 0.7792599906505258,
+      "validation": 0.8149744794492486
+    },
+    {
+      "epoch": 84,
+      "train": 0.779554045698053,
+      "validation": 0.8175929863027264
+    },
+    {
+      "epoch": 85,
+      "train": 0.7781930139574426,
+      "validation": 0.8141632196178754
+    },
+    {
+      "epoch": 86,
+      "train": 0.7783698028302487,
+      "validation": 0.8149703160103201
+    },
+    {
+      "epoch": 87,
+      "train": 0.7771878348036504,
+      "validation": 0.8125077294873465
+    },
+    {
+      "epoch": 88,
+      "train": 0.777254667578571,
+      "validation": 0.814246419439707
+    },
+    {
+      "epoch": 89,
+      "train": 0.7763092476865306,
+      "validation": 0.8193738960729988
+    },
+    {
+      "epoch": 90,
+      "train": 0.7767435406328499,
+      "validation": 0.8130022344347138
+    }
+  ],
+  "best": 0.8100857296334334,
+  "best_epoch": 77,
+  "parameter_count": 1805937,
+  "elapsed_seconds": 1644.3127617835999,
+  "device": "cuda",
+  "training_examples": 18000,
+  "validation_examples": 2000,
+  "split": "torch.manual_seed(42); random_split(range(20000), [18000, 2000]), as in Finetuning Absorber Only.ipynb",
+  "optimizer": "AdamW lr 0.0003 weight decay 0.1",
+  "epochs": 90,
+  "batch_size": 32,
+  "loss": "sum categorical cross entropy plus squared error on normalized numeric fields, divided by active field count",
+  "architecture": "12 blocks, 12 attention heads of dimension 55; 5-dimensional learned slot plus 50 spectral features, bidirectional attention",
+  "initialization": "from scratch; no structural pretraining",
+  "limitations": [
+    "Single seed.",
+    "No structural pretraining, unlike Meta-GPT.",
+    "Loss scale is not comparable to autoregressive token loss.",
+    "No FDTD evaluation."
+  ]
+}

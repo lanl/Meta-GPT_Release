@@ -1,0 +1,38 @@
+{
+  "group": "heldout_free",
+  "target_split": "composition_test",
+  "patterned_metal_forced_to_Au": false,
+  "checkpoint": "MetaGPT_Holdout_AuCross/finetuned_state_dict.pt",
+  "checkpoint_best_epoch": 52,
+  "targets": 50,
+  "samples_per_target": 8,
+  "designs": 400,
+  "seed": 20261129,
+  "attempts_total": 433,
+  "first_attempt_valid": 367,
+  "first_attempt_valid_fraction": 0.9175,
+  "unique_designs": 400,
+  "au_top": 58,
+  "has_cross": 237,
+  "au_top_and_cross": 11,
+  "targets_with_any_au_top_and_cross": 11,
+  "equals_target": 0,
+  "in_training_set": 0,
+  "top_metals": {
+    "Cu": 89,
+    "Al": 84,
+    "Ag": 122,
+    "Au": 58,
+    "Cr": 32,
+    "Ti": 15
+  },
+  "gold_material_for_build": "Au (Gold) - Palik",
+  "cluster_folder": "<CLUSTER_WORKDIR>/HoldoutAuCross_heldout_free/",
+  "scope": "Structures only. No FDTD simulation has been run.",
+  "limitations": [
+    "Single model seed and single sampling seed.",
+    "Samples for one target share a target and are not independent.",
+    "Held-out and ordinary targets are different structures, not spectrally matched.",
+    "Validity here is syntactic and lattice consistency, not fabrication feasibility."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 20261103,
+  "source_sha256": "abe36b1cd99739017e027cdd25e9e34b774a9cbcd35c966009bc767d98069009",
+  "split_counts": {
+    "train": 14358,
+    "validation": 1795,
+    "test": 1795,
+    "composition_validation": 1026,
+    "composition_test": 1026
+  },
+  "structures": 20000,
+  "translation_equivalence_groups": 20000,
+  "roundtrip_verified": 20000,
+  "holdout": "Au top layer and at least one X cell",
+  "limitations": [
+    "Symmetry beyond periodic translations is not collapsed.",
+    "Pretraining corpus has not yet been filtered.",
+    "No guarantee existing targets are physically valid: absorption range audit is pending.",
+    "The proposed parameter encoding is variable length and uses three fields per cell; token vocabulary, sequence lengths, parameters, and compute must be compared explicitly."
+  ]
+}

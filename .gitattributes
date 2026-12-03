@@ -1,0 +1,8 @@
+# Large binary files: track with Git LFS.
+data/master_absorption.pt filter=lfs diff=lfs merge=lfs -text
+checkpoints/surrogate_solver/checkpoint.ckpt filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.ipynb text eol=lf
